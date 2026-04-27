@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ano, tara?</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coiny&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Coiny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+      background-color: #F6F9D7;
+      margin: 0;
+      color: #333;
+    }
+    .navbar {
+      background-color: #6B5B93;
+      display: flex;
+      align-items: center;
+      padding: 10px 5%;
+      color: white;
+    }
+    .nav-logo { 
+      font-size: 30px; 
+      font-weight: bold; 
+      margin-right: 20px; 
+    }
+    .nav-links { 
+      display: flex; 
+      gap: 15px; 
+      flex-grow: 1; 
+      font-size: 14px; 
+    }
+    .nav-links a { 
+      color: #ddd; 
+      text-decoration: none; 
+    }
+    .search-container { 
+      display: flex; 
+    }
+    .search-input { 
+      padding: 8px; 
+      border: none; 
+      border-radius: 4px 0 0 4px; 
+      width: 200px; 
+    }
+    .search-btn { 
+      background: none; 
+      border: 1px solid #FFB3BA; 
+      color: #FFB3BA; 
+      padding: 8px 15px; 
+      border-radius: 0 4px 4px 0; 
+      cursor: pointer; 
+    }
+    .main-container { 
+      padding: 30px 5%; 
+    }
+    .form-group { 
+      margin-bottom: 15px; 
+    }
+    .form-row { 
+      display: flex; 
+      gap: 15px; 
+    }
+    label { 
+      display: block; 
+      font-size: 13px; 
+      color: #666; 
+      margin-bottom: 5px; 
+    }
+    input[type="text"], input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    h1 { 
+      font-size: 1.5em; 
+      margin-bottom: 20px; 
+      text-align: center;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #ffffff;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 4px;
+      margin-top: 5px;
+    }
+    .dropdown-content a {
+      color: #333 !important; 
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      font-size: 13px;
+    }
+    .dropdown-content a:hover {
+      background-color: #f1f1f1;
+      color: #94C4F2!important;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    .author {
+      display: grid;
+      gap: 15px;
+      padding: 20px; 
+      grid-template-columns: repeat(3, 265px);
+      justify-content: center;
+
+    }
+    .authorbox {
+      background-color: white;
+      padding: 20px;
+      border-radius: 6px;
+      text-align: center;
+      border: 1px solid #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+    }
+    .authorbox h3 {
+      font-weight: bold; 
+      font-size: 1.1em; 
+      margin-bottom: 10px; 
+      min-height: 40px; 
+    }
+    .authorbox p {
+      margin-bottom: 10px;
+    }
+    .authorbox:hover {
+      transform: translateY(-3px); 
+    }
+    .pthing {
+      margin: 40px auto;
+      max-width: 760px;
+      padding: 15px;
+      color:#ffffff;
+      text-align: center;
+      background-color: #FF677D;
+      border-radius: 6px; 
+    }
+    .pthing:hover {
+      transform: translateY(-3px); 
+    }
+
+  </style>
+</head>
+<body>
+ <nav class="navbar">
+  <div class="nav-logo">Ano, tara?</div>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <div class="dropdown">
+      <a href="#" class="dropbtn">Categories ▾</a>
+      <div class="dropdown-content">
+        <a href="#dubai-cookies">Dubai Chewy Cookies</a>
+        <a href="#ilocos-empanada">Ilocos Empanada</a>
+        <a href="#pandesal">Pandesal</a>
+        <a href="#ice-scramble">Ice Scramble</a>
+      </div>
+    </div>
+    <a href="about.html">About Company</a>
+  </div>
+ 
+</nav>
+
+<h1> About the Authors </h1>
+<div class="author">
+  <div class="authorbox">
+    <h2>Calvin Munez</h2>
+    <p>Role: Checkout List</p>
+    <p>"I would rather be a warrior in a garden, than a gardener in a war."</p>
+  </div>
+
+   <div class="authorbox">
+    <h2>Ariana Belmonte</h2>
+    <p>Role: About the Authors Page </p>
+    <p> "Do not do to others, what you gonna do with that dessert."</p>
+  </div>
+  
+  <div class="authorbox">
+    <h2>Jewel Morales </h2>
+    <p>Role: Home Page, Product List</p>
+    <p>"Young stunna, I'm a big boss oma, pera nakagoma
+Two sprays bago lumabas, maaroma
+Dama mo sa aura, malakas, walang boka
+Ballin' ako kahit walang bola"</p>
+  </div>
+</div>
+
+ <p class="pthing">This online shopping website was created to show the different well-known Filipino foods, which include: Dubai Chewy Cookie, Ilocos Empanada, Pandesal, and Ice Scramble. Our group's goal is to bring together both trending and local foods that are easily accessible for everyone to enjoy. Through this, we hope to give our customers a satisfying, great food experience.</p>
+
+</body>
+</html>
